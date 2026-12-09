@@ -53,3 +53,28 @@ The solution uses a prefix-sum approach where the running sum represents the alt
 * **O(1)**, as only two variables (`sum` and `mx`) are used.
 
 ---
+
+# 2256. Minimum Average Difference
+
+## Problem Statement
+Given an integer array `nums`, find the index where the absolute difference between the average of the elements before and including that index and the average of the remaining elements is minimum. Return the smallest such index.
+
+## Approach
+- Build a prefix sum array using `long` to avoid integer overflow.
+- Traverse each index and calculate the left-side average using the prefix sum.
+- Calculate the right-side average using the total sum minus the current prefix sum.
+- If the current index is the last index, consider the right-side average as `0`.
+- Calculate the absolute difference and update the minimum difference and answer index whenever a smaller difference is found.
+
+## Topic + Technique Used
+- **Topic:** Arrays
+- **Technique:** Prefix Sum and Greedy Minimum Tracking
+
+## Time Complexity
+O(n), where n is the length of the array. Prefix sum construction and traversal both take linear time.
+
+## Space Complexity
+O(n), for storing the prefix sum array.
+
+---
+
