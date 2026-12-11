@@ -309,3 +309,24 @@ Only a constant number of variables are used.
 
 ---
 
+# 73. Set Matrix Zeroes
+
+## Problem Statement
+Given an `m x n` matrix, if an element is `0`, set its entire row and column to `0`. Perform the operation in-place.
+
+## Approach
+- Create two HashSets: one to store row indices and another to store column indices.
+- Traverse the matrix and identify all cells containing `0`.
+- Store their row and column indices in the respective HashSets.
+- Traverse the matrix again.
+- If a cell's row or column index exists in the corresponding HashSet, set that cell to `0`.
+
+## Topic + Technique Used
+- **Topic:** Arrays / Matrix
+- **Technique:** HashSet and Two-Pass Traversal
+
+## Time Complexity
+O(n × m), where n is the number of rows and m is the number of columns. The matrix is traversed twice.
+
+## Space Complexity
+O(n + m), for storing the zero-containing row and column indices.
