@@ -35,7 +35,7 @@ My goal is to strengthen my understanding of Data Structures and Algorithms, imp
 | -------------- |----------|
 | Language       | Java     |
 | Platform       | LeetCode |
-| Total Problems | 93       |
+| Total Problems | 101      |
 | Topics Covered | 17       |
 
 ---
@@ -72,23 +72,23 @@ LeetCode-Java
 
 The table below shows the number of LeetCode problems solved in each Data Structures and Algorithms topic.
 
-| Topic | Problems Solved |
-| :----- |----------------:|
-| Arrays         |               7 |
+| Topic          | Problems Solved |
+| :--------------|----------------:|
+| Arrays         |               9 |
 | Binary Search  |               5 |
 | Dynamic Progm  |               2 |
-| Greedy         |               9 |
+| Greedy         |              10 |
 | Hashing        |              11 |
-| Linked List    |              11 |
-| Math           |              17 |
-| Prefix Sum     |               2 |
+| Linked List    |              12 |
+| Math           |              18 |
+| Prefix Sum     |               3 |
 | Priority Queue |               2 |
 | Recursion      |               3 |
 | Sliding Window |               2 |
 | Sorting        |               2 |
 | Stack          |               5 |
 | Stimulation    |               3 |
-| String         |               4 |
+| String         |               6 |
 | Tree           |               2 |
 | Two Pointers   |               6 |
 
