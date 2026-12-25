@@ -155,3 +155,26 @@ This implementation uses recursion instead of the common iterative approach to p
 
 ---
 
+# 784. Letter Case Permutation
+
+## Problem Statement
+Given a string `s`, return all possible strings formed by changing the case of its letters. Digits remain unchanged.
+
+## Approach
+- Use recursion to process the string character by character.
+- If the current character is a digit, append it and move to the next index.
+- If it is a letter, explore two possibilities:
+  - Convert it to lowercase.
+  - Convert it to uppercase.
+- Use backtracking with `StringBuilder` to remove the previously added character after each recursive call.
+- When all characters are processed, add the generated string to the result list.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and StringBuilder
+
+## Time Complexity
+O(n × 2^L), where n is the length of the string and L is the number of letters. There are 2^L possible permutations, and each requires O(n) time to construct.
+
+## Space Complexity
+O(n × 2^L), for storing the generated permutations. The recursion depth and StringBuilder require O(n) auxiliary space.
