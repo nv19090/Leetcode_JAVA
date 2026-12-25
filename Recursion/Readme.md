@@ -251,3 +251,29 @@ O(n × Cₙ), where Cₙ is the nth Catalan number, representing the number of v
 
 ## Space Complexity
 O(n × Cₙ) for storing the result, with O(n) auxiliary space for recursion and the StringBuilder.
+
+---
+
+# 17. Letter Combinations of a Phone Number
+
+## Problem Statement
+Given a string `digits` containing digits from 2 to 9, return all possible letter combinations that the number could represent based on the phone keypad mapping.
+
+## Approach
+- Use recursion and backtracking to generate all possible letter combinations.
+- Maintain a `StringBuilder process` to store the current combination.
+- Use a string array to map each digit to its corresponding letters.
+- Iterate through all letters mapped to the current digit.
+- Append each character to `process` and recursively process the next digit.
+- Once all digits are processed, add the generated combination to the result list.
+- Backtrack by removing the last appended character using `deleteCharAt()` after each recursive call.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and String Generation
+
+## Time Complexity
+O(4ⁿ × n), where `n` is the length of the input string. In the worst case, each digit has 4 possible letters, generating up to 4ⁿ combinations, with O(n) time required to construct each combination.
+
+## Space Complexity
+O(n) auxiliary space for the recursion stack and StringBuilder, excluding the result list. The result list requires O(n × 4ⁿ) space in the worst case.
