@@ -202,3 +202,27 @@ O(n × 2^n), where n is the length of the array. There are 2^n subsets, and copy
 
 ## Space Complexity
 O(n × 2^n), for storing all subsets. Auxiliary recursion and temporary subset space require O(n).
+
+---
+
+# 90. Subsets II
+
+## Problem Statement
+Given an integer array `nums` that may contain duplicates, return all possible subsets (the power set). The solution must not contain duplicate subsets.
+
+## Approach
+- Sort the array to bring duplicate elements together.
+- Use recursion and backtracking to generate all possible subsets.
+- Add the current `process` list to the result at every recursive call.
+- Iterate through the remaining elements and skip duplicates using `if (j > i && nums[j] == nums[j - 1])`.
+- Include the current element, make a recursive call, and backtrack by removing the last element.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking, Sorting, and Duplicate Skipping
+
+## Time Complexity
+O(n × 2ⁿ), where n is the length of the array. There can be up to 2ⁿ subsets, and copying each subset takes O(n) time.
+
+## Space Complexity
+O(n × 2ⁿ) for storing the result, with O(n) auxiliary space for recursion and the current subset.
