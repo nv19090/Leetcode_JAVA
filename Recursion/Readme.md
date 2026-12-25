@@ -226,3 +226,28 @@ O(n × 2ⁿ), where n is the length of the array. There can be up to 2ⁿ subset
 
 ## Space Complexity
 O(n × 2ⁿ) for storing the result, with O(n) auxiliary space for recursion and the current subset.
+
+---
+
+# 22. Generate Parentheses
+
+## Problem Statement
+Given an integer `n`, generate all combinations of `n` pairs of parentheses that are valid and properly closed.
+
+## Approach
+- Use recursion and backtracking to generate valid parentheses combinations.
+- Maintain counters for opening and closing parentheses.
+- Add an opening parenthesis if the number of opening parentheses is less than `n`.
+- Add a closing parenthesis only if the number of closing parentheses is less than the number of opening parentheses.
+- Once the generated string reaches length `2 * n`, add it to the result.
+- Backtrack by removing the last appended character after each recursive call.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and Constraint-Based Generation
+
+## Time Complexity
+O(n × Cₙ), where Cₙ is the nth Catalan number, representing the number of valid combinations. Each combination takes O(n) time to construct and store.
+
+## Space Complexity
+O(n × Cₙ) for storing the result, with O(n) auxiliary space for recursion and the StringBuilder.
