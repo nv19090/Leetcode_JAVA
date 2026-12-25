@@ -178,3 +178,27 @@ O(n × 2^L), where n is the length of the string and L is the number of letters.
 
 ## Space Complexity
 O(n × 2^L), for storing the generated permutations. The recursion depth and StringBuilder require O(n) auxiliary space.
+
+---
+
+# 78. Subsets
+
+## Problem Statement
+Given an integer array `nums` containing unique elements, return all possible subsets (the power set), including the empty subset and the original array.
+
+## Approach
+- Use recursion to explore two choices for every element.
+- First, exclude the current element and move to the next index.
+- Then, include the current element in the `process` list and make a recursive call.
+- Use backtracking by removing the last added element after the recursive call.
+- When all elements are processed, add a copy of the current subset to the result list.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and Include/Exclude Approach
+
+## Time Complexity
+O(n × 2^n), where n is the length of the array. There are 2^n subsets, and copying each subset takes O(n) time.
+
+## Space Complexity
+O(n × 2^n), for storing all subsets. Auxiliary recursion and temporary subset space require O(n).
