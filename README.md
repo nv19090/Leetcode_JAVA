@@ -35,7 +35,7 @@ My goal is to strengthen my understanding of Data Structures and Algorithms, imp
 | -------------- |----------|
 | Language       | Java     |
 | Platform       | LeetCode |
-| Total Problems | 101      |
+| Total Problems | 104      |
 | Topics Covered | 17       |
 
 ---
@@ -83,7 +83,7 @@ The table below shows the number of LeetCode problems solved in each Data Struct
 | Math           |              18 |
 | Prefix Sum     |               3 |
 | Priority Queue |               2 |
-| Recursion      |               3 |
+| Recursion      |               6 |
 | Sliding Window |               2 |
 | Sorting        |               2 |
 | Stack          |               5 |
