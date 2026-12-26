@@ -337,3 +337,32 @@ O(2ⁿ × n), where `n` is the number of candidates. There can be up to 2ⁿ sub
 
 ## Space Complexity
 O(n) auxiliary space for the recursion stack and current combination, excluding the result list. The result list requires additional space proportional to the total number of generated combinations.
+
+---
+
+# 46. Permutations
+
+## Problem Statement
+Given an array `nums` of distinct integers, return all possible permutations of the array. You can return the answer in any order.
+
+## Approach
+- Use recursion and backtracking to generate all possible permutations.
+- Maintain a `process` list to store the current permutation.
+- Use a boolean array `used` to track which elements have already been included.
+- Iterate through all elements of the array:
+  - Skip the element if it is already used.
+  - Mark the current element as used.
+  - Add the element to `process`.
+  - Recursively generate the remaining permutations.
+  - Backtrack by removing the last element and marking it as unused.
+- When `process.size() == n`, add a copy of the current permutation to the result list.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and Permutation Generation using a Visited Array
+
+## Time Complexity
+O(n × n!), where `n!` represents the total number of possible permutations and copying each permutation takes O(n) time.
+
+## Space Complexity
+O(n) auxiliary space for the recursion stack, `process` list, and `used` array, excluding the result list. The result list requires O(n × n!) space.
