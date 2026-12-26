@@ -366,3 +366,36 @@ O(n × n!), where `n!` represents the total number of possible permutations and 
 
 ## Space Complexity
 O(n) auxiliary space for the recursion stack, `process` list, and `used` array, excluding the result list. The result list requires O(n × n!) space.
+
+---
+
+# 47. Permutations II
+
+## Problem Statement
+Given an integer array `nums` that may contain duplicates, return all possible unique permutations in any order.
+
+## Approach
+- Use recursion and backtracking to generate all possible unique permutations.
+- Sort the `nums` array to bring duplicate elements together.
+- Maintain a `process` list to store the current permutation.
+- Use a boolean array `used` to track which elements have already been included.
+- Iterate through all elements of the array:
+  - Skip an element if it is already used.
+  - Skip duplicate elements if the previous identical element has not been used in the current recursion path (`!used[i - 1]`).
+  - Mark the current element as used and add it to `process`.
+  - Recursively generate the remaining permutations.
+  - Backtrack by removing the last element and marking it as unused.
+- When `process.size() == n`, add a copy of the current permutation to the result list.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking, Permutation Generation using a Visited Array and Duplicate Handling
+
+## Time Complexity
+O(n × n!), where `n!` is the maximum number of permutations. Each permutation takes O(n) time to construct and store. Sorting takes O(n log n).
+
+## Space Complexity
+O(n) auxiliary space for the recursion stack, `process` list, and `used` array, excluding the result list. The result list requires O(n × k) space, where `k` is the number of unique permutations.
+
+---
+
