@@ -277,3 +277,63 @@ O(4ⁿ × n), where `n` is the length of the input string. In the worst case, ea
 
 ## Space Complexity
 O(n) auxiliary space for the recursion stack and StringBuilder, excluding the result list. The result list requires O(n × 4ⁿ) space in the worst case.
+
+---
+
+# 39. Combination Sum
+
+## Problem Statement
+Given an array of distinct integers `candidates` and an integer `target`, return all unique combinations of candidates where the chosen numbers sum to `target`.
+
+You may use the same number from `candidates` an unlimited number of times. The combinations can be returned in any order.
+
+## Approach
+- Use recursion and backtracking to generate all possible combinations.
+- Maintain a `process` list to store the current combination.
+- Use two choices at each index:
+  - **Include:** Add the current candidate to `process` and recursively call the same index because elements can be reused.
+  - **Exclude:** Remove the last added element and recursively move to the next index.
+- Maintain a `sum` variable to track the current combination's sum.
+- If `sum == target`, add a copy of `process` to the result list.
+- If `sum > target` or all candidates are processed, terminate the recursive call.
+- Backtrack using `process.remove()` to explore other combinations.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking and Include-Exclude Pattern
+
+## Time Complexity
+O(2^(target/min) × target/min), where `min` is the smallest candidate value. This is an approximate upper-bound representation of the recursion search, excluding result-copying overhead.
+
+## Space Complexity
+O(target/min) auxiliary space for the recursion stack and current combination, excluding the result list. The result list requires additional space proportional to the total number of generated combinations.
+
+---
+
+# 40. Combination Sum II
+
+## Problem Statement
+Given an array `candidates` of distinct or repeated integers and a target integer `target`, return all unique combinations where the chosen numbers sum to `target`.
+
+Each number in `candidates` may be used only once in each combination. The solution must not contain duplicate combinations.
+
+## Approach
+- Use recursion and backtracking with the Include-Exclude pattern.
+- Sort the `candidates` array to bring duplicate elements together.
+- Maintain a `process` list to store the current combination.
+- At each index, make two choices:
+  - **Include:** Add the current candidate to `process` and recursively move to the next index (`i + 1`) because each element can be used only once.
+  - **Exclude:** Remove the last added element using backtracking.
+- Use a `while` loop to skip duplicate elements while making the exclude choice, preventing duplicate combinations.
+- If `sum == target`, add a copy of `process` to the result list.
+- If `sum > target` or all candidates are processed, terminate the recursive call.
+
+## Topic + Technique Used
+- **Topic:** Recursion
+- **Technique:** Backtracking, Include-Exclude Pattern and Duplicate Handling
+
+## Time Complexity
+O(2ⁿ × n), where `n` is the number of candidates. There can be up to 2ⁿ subsets, and copying a combination into the result can take O(n) time.
+
+## Space Complexity
+O(n) auxiliary space for the recursion stack and current combination, excluding the result list. The result list requires additional space proportional to the total number of generated combinations.
